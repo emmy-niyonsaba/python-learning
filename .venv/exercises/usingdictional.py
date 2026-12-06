@@ -16,3 +16,6 @@ for key in studentData:
 for value in studentData.values():
     print(value)
 
+
+for k,v in studentData.items():
+    print(k,": ",v)
