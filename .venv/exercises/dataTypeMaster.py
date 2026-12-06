@@ -6,4 +6,14 @@ def showDetails():
     age = 23
     print("His name is:", name, "and the age is:", age)
 
-showDetails()
+# showDetails()
+# More about bitwise operator 
+
+
+def FindBitWise(numbers):
+    a,b,*rest =numbers
+    result =a|b
+    return result
+
+print(FindBitWise([1,2,3,4]))
+    
